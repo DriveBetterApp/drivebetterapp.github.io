@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # DriveBetter privacy policy
 
-Effective December 25, 2026. This covers the DriveBetter Android app (`com.drivebetter.speedcam`).
+Effective December 26, 2026. This covers the DriveBetter Android app (`com.drivebetter.speedcam`).
 
 **In short:** no account, no ads, no tracking. The developer doesn't collect, receive or sell your data. The app has no
 server of its own.
@@ -45,7 +45,7 @@ rules, and the developer doesn't control how long it keeps requests.
 The Directions button opens your own map app, such as Google Maps or Waze. DriveBetter doesn't tell it where you are or where
 you're going. What you do there is covered by that app's privacy policy.
 
-Google Play handles the payment if you buy the yearly subscription. The app learns only whether you have it and its price, never your
+Google Play handles the payment if you buy the yearly subscription. The app learns only whether you have it, about when it ends if you cancelled, and its price, never your
 payment details. To do this it contacts Google Play when you open it, and Google's payment software in the app may send Google
 technical information about how it's working. The developer can see orders in Google Play, as for any app sold there.
 
@@ -63,6 +63,9 @@ The app first asks only for location. The others are asked only if you choose au
 | Physical activity (optional) | Noticing that you're driving, or have parked. Steps and health data aren't read |
 | Notifications (optional) | Showing camera alerts and that a drive is being watched |
 | Nearby devices (optional) | Showing your paired devices so you can choose your cars, and starting when your phone connects to one |
+
+Android also lists "prevent phone from sleeping" for the app. It keeps beeps and voice on time with the screen off, only during a
+camera alert or when the app has to tell you something.
 
 ## Your choices
 
