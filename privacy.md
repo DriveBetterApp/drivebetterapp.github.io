@@ -24,11 +24,11 @@ the cameras you came to (see below).
 - How many drives, driving days, camera warnings and trophies there have been (just the counts), to show you and to know when to offer automatic start or ask for your support
 - Your history: for each camera you came to in the past 365 days, its street and city, the date and time, your speed, the
   speed limit and whether you were alerted. You can delete it or turn it off on the My Status page
-- Whether you have the subscription
+- Whether you have the subscription, and the day you first used the app (your free time is counted from that day)
 - Which Bluetooth devices you chose as your cars (their Bluetooth addresses), and whether one is connected
 - Saved pieces of the map, so they don't have to be downloaded again
 
-If you use Android's backup, your settings, these counts and whether you have the subscription may be included in the backup in
+If you use Android's backup, your settings, these counts, whether you have the subscription and the day you first used the app may be included in the backup in
 your Google account. Your history and your chosen cars are left out of it. If you copy your apps directly from one phone to another, they may be copied too.
 
 ## What's sent to another service
