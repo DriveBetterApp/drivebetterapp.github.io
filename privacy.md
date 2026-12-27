@@ -20,7 +20,7 @@ the cameras you came to (see below).
 ## What's kept on your phone
 
 - Your settings
-- The state you were last in, and a few details used to detect drives
+- The country or state you were last in, and a few details used to detect drives
 - How many drives, driving days, camera warnings and trophies there have been (just the counts), to show you and to know when to offer automatic start or ask for your support
 - Your history: for each camera you came to in the past 365 days, its street and city, the date and time, your speed, the
   speed limit and whether you were alerted. You can delete it or turn it off on the My Status page
